@@ -5,6 +5,7 @@
 - *Probabilistic Robotics* by Sebastian Thrun, Wolfram Burgard and Dieter Fox – covers probabilistic models and SLAM.
 - *Robotics, Vision & Control* by Peter Corke – introduces computer vision and control for robotics and includes MATLAB/Simulink examples.
 - *Introduction to Autonomous Robots* by Correll et al. – open text covering perception, planning and control.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) – A categorized reference for robot hardware, simulation, learning models, datasets, and benchmarks.
 
 ## Online Courses
 - **MIT 6.141 Robotics: Science and Systems** – lecture videos and notes covering control, planning, perception, localization and mapping.
